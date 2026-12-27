@@ -1,0 +1,15 @@
+# Mahmoud Mazarji
+> Researcher in Advanced Microscopy of Lignin, Department of Chemistry, Stockholm University. Personal homepage: https://mazarji.github.io/
+
+## Status of the work (December 2026)
+- Finished and funded: LIGNIRON, Marie Sklodowska-Curie postdoctoral fellowship, 2024-2026, grant agreement 101110639 (https://doi.org/10.3030/101110639).
+- First results, preprint only: lignin-stabilized polystyrene nanoplastics as reference materials (https://doi.org/10.26434/chemrxiv.15001839/v1).
+- Ongoing: lignin imaging (current position) and tests of fluorescence lifetime imaging (FLIM) for nanoplastics.
+- Idea stage, not awarded projects: X-ray and synchrotron detection of nanoplastics (not done yet), other plastics, eco-corona studies, removal of nanoplastics from water.
+- Aim: environmentally relevant reference nanoplastics that more labs can use. Open to collaboration on AI image analysis and X-ray methods.
+- CIRCULIG, SUSLIG and LIGNOLOOP are grants of the research group. They are not personal grants of Mahmoud Mazarji.
+
+## Pages
+- Homepage: https://mazarji.github.io/
+- What are nanoplastics? A short guide: https://mazarji.github.io/nanoplastics.html
+- ORCID: https://orcid.org/0000-0003-4398-8832
