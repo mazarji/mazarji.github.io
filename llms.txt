@@ -9,6 +9,7 @@
 ## Status of the work (December 2026)
 - Finished and funded: LIGNIRON, Marie Sklodowska-Curie postdoctoral fellowship, 2024-2026, grant agreement 101110639 (https://doi.org/10.3030/101110639).
 - First results, preprint only: lignin-stabilized polystyrene nanoplastics as reference materials (https://doi.org/10.26434/chemrxiv.15001839/v1).
+- The page order is: nanoplastics and LIGNIRON, AI tool, collaboration, career path, who he is, contact.
 - Extending the method to other plastics. The current process for polystyrene is at about TRL 4 (his own estimate).
 - Principle: environmentally relevant reference nanoplastics without added dyes or labels.
 - Ongoing: lignin imaging (current position) and tests of fluorescence lifetime imaging (FLIM) for nanoplastics.
