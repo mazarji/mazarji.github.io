@@ -22,4 +22,6 @@
 ## Pages
 - Homepage: https://mazarji.github.io/
 - What are nanoplastics? A short guide: https://mazarji.github.io/nanoplastics.html
+- Protocols and techniques: https://mazarji.github.io/protocols.html
+- Protocol, count and measure nanoplastics in TEM images: https://mazarji.github.io/protocol-measure-nanoplastics.html
 - ORCID: https://orcid.org/0000-0003-4398-8832
