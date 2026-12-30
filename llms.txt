@@ -26,6 +26,6 @@
 - LIGNIRON project, with animation: https://mazarji.github.io/projects.html
 - Proposal collaboration, and who he would like to write with: https://mazarji.github.io/proposals.html
 - What are nanoplastics? A short guide: https://mazarji.github.io/nanoplastics.html
-- Sharing knowledge, free protocols (please cite the original method, not the website): https://mazarji.github.io/protocols.html
+- Sharing knowledge on nanoplastic detection, free protocols (please cite the original method, not the website): https://mazarji.github.io/protocols.html
 - Protocol, count and measure nanoplastics in TEM images: https://mazarji.github.io/protocol-measure-nanoplastics.html
 - ORCID: https://orcid.org/0000-0003-4398-8832
