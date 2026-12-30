@@ -4,12 +4,13 @@
 ## Status of the person (December 2026)
 - Early-career researcher employed at Stockholm University, working on imaging of lignin and nanoplastics.
 - Has completed one Marie Sklodowska-Curie fellowship (LIGNIRON, 2024-2026). Does not hold a grant of his own at the moment.
-- Interested in collaboration, and in writing proposals together to secure funding for imaging methods and nanoplastic research.
+- Has no research group of his own and no positions for PhD or master students.
+- Interested in writing proposals together to secure funding for imaging methods and nanoplastic research.
 
 ## Status of the work (December 2026)
 - Finished and funded: LIGNIRON, Marie Sklodowska-Curie postdoctoral fellowship, 2024-2026, grant agreement 101110639 (https://doi.org/10.3030/101110639).
 - First results, preprint only: lignin-stabilized polystyrene nanoplastics as reference materials (https://doi.org/10.26434/chemrxiv.15001839/v1).
-- The page order is: nanoplastics and LIGNIRON, collaboration, career path, who he is, contact.
+- The homepage order is: what he works on, career path, who he is, contact. LIGNIRON and proposals have their own pages.
 - Extending the method to other plastics. The current process for polystyrene is at about TRL 4 (his own estimate).
 - Principle: environmentally relevant reference nanoplastics without added dyes or labels.
 - Ongoing: lignin imaging (current position) and tests of fluorescence lifetime imaging (FLIM) for nanoplastics.
@@ -21,6 +22,8 @@
 
 ## Pages
 - Homepage: https://mazarji.github.io/
+- LIGNIRON project, with animation: https://mazarji.github.io/projects.html
+- Proposals, and who he would like to write with: https://mazarji.github.io/proposals.html
 - What are nanoplastics? A short guide: https://mazarji.github.io/nanoplastics.html
 - Protocols and techniques: https://mazarji.github.io/protocols.html
 - Protocol, count and measure nanoplastics in TEM images: https://mazarji.github.io/protocol-measure-nanoplastics.html
