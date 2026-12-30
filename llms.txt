@@ -23,7 +23,8 @@
 ## Pages
 - Homepage: https://mazarji.github.io/
 - About him, his passion and career path: https://mazarji.github.io/about.html
-- LIGNIRON project, with animation: https://mazarji.github.io/projects.html
+- Projects: https://mazarji.github.io/projects.html
+- LIGNIRON project, permanent address, with animation: https://mazarji.github.io/ligniron.html
 - Proposal collaboration, and who he would like to write with: https://mazarji.github.io/proposals.html
 - What are nanoplastics? A short guide: https://mazarji.github.io/nanoplastics.html
 - Sharing knowledge on nanoplastic detection, free protocols (please cite the original method, not the website): https://mazarji.github.io/protocols.html
