@@ -10,15 +10,26 @@ MIN_NM, MAX_NM = 20, 1000  # size range that makes sense for your sample
 
 
 def measure(masks, nm_per_pixel, min_nm, max_nm):
-    """Return the diameter (nm) of every particle that is fully inside the image."""
-    diameters = []
+    """Return the diameter (nm) of every whole particle. Each particle is counted once."""
+    found = []
     for m in masks:
-        s = m["segmentation"]
-        if s[0].any() or s[-1].any() or s[:, 0].any() or s[:, -1].any():
-            continue  # cut by the image edge
+        s = np.asarray(m["segmentation"], dtype=bool)
         d = 2 * np.sqrt(s.sum() / np.pi) * nm_per_pixel
         if min_nm <= d <= max_nm:
-            diameters.append(float(d))
+            found.append((float(d), s))
+    found.sort(key=lambda x: x[0], reverse=True)  # largest first
+
+    diameters = []
+    covered = None
+    for d, s in found:
+        if covered is None:
+            covered = np.zeros_like(s)
+        if (s & covered).sum() > 0.5 * s.sum():
+            continue  # a part of a larger particle, for example its core
+        covered |= s
+        if s[0].any() or s[-1].any() or s[:, 0].any() or s[:, -1].any():
+            continue  # cut by the image edge
+        diameters.append(d)
     return diameters
 
 

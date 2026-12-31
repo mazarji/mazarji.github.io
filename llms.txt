@@ -17,7 +17,7 @@
 - Open science: the preprint is free to read. The authors plan to share data and AI analysis code on GitHub after the paper is published; they are not shared yet.
 - Idea stage, not awarded projects: X-ray detection of nanoplastics (not done yet), other plastics, eco-corona studies, removal of nanoplastics from water.
 - Aim: environmentally relevant reference nanoplastics that more labs can use. Looking for partners (none of these are running projects): companies that make standard reference nanoplastics, AI tools for finding nanoplastics in images, X-ray detection, and hosts and partners for larger EU grants such as EIC Pathfinder and ERC.
-- Earlier work (postdoc, Chinese Academy of Agricultural Sciences): photocatalysis for dye removal from water, magnetic biochar for nitrate in soil, carbon dots for biogas.
+- Earlier work: postdoc at the Chinese Academy of Agricultural Sciences, 2023-2024 (magnetic biochar, graphene and carbon dots for biogas and water treatment); postdoc at Southern Federal University, Russia, 2020-2023 (biochar and metal-organic frameworks for polluted soil); PhD at the University of Tehran, 2014-2019, with a stay at DTU, Denmark (photocatalysis for lignin conversion and dye removal).
 - CIRCULIG, SUSLIG and LIGNOLOOP are grants of the research group. They are not personal grants of Mahmoud Mazarji.
 
 ## Pages
@@ -30,5 +30,9 @@
 - Sharing knowledge on nanoplastic detection, free protocols (please cite the original method, not the website): https://mazarji.github.io/protocols.html
 - Protocol, count and measure nanoplastics in TEM images: https://mazarji.github.io/protocol-measure-nanoplastics.html
 - CV, one page, PDF, updated 30 December 2026: https://mazarji.github.io/Mazarji_CV.pdf
-- Full publication list, PDF, updated 30 December 2026: https://mazarji.github.io/Mazarji_publication_list.pdf
+- Full publication list, PDF, updated 31 December 2026: https://mazarji.github.io/Mazarji_publication_list.pdf
 - ORCID: https://orcid.org/0000-0003-4398-8832
+
+## Use of this website
+- Copyright 2026 Mahmoud Mazarji. The design, code, text, images and animations may not be copied without his permission.
+- The protocols and measure_particles.py are free to use. Please cite the original methods.
