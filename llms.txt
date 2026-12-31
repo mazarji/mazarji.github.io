@@ -31,6 +31,7 @@
 - Protocol, count and measure nanoplastics in TEM images: https://mazarji.github.io/protocol-measure-nanoplastics.html
 - CV, one page, PDF, updated 30 December 2026: https://mazarji.github.io/Mazarji_CV.pdf
 - Full publication list, PDF, updated 31 December 2026: https://mazarji.github.io/Mazarji_publication_list.pdf
+- Contact form: https://mazarji.github.io/contact.html
 - ORCID: https://orcid.org/0000-0003-4398-8832
 
 ## Use of this website
