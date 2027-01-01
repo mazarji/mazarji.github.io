@@ -17,7 +17,8 @@
 - Open science: the preprint is free to read. The authors plan to share data and AI analysis code on GitHub after the paper is published; they are not shared yet.
 - Idea stage, not awarded projects: X-ray detection of nanoplastics (not done yet), other plastics, eco-corona studies, removal of nanoplastics from water.
 - Aim: environmentally relevant reference nanoplastics that more labs can use. Looking for partners (none of these are running projects): companies that make standard reference nanoplastics, AI tools for finding nanoplastics in images, X-ray detection, and hosts and partners for larger EU grants such as EIC Pathfinder and ERC.
-- Earlier work: postdoc at the Chinese Academy of Agricultural Sciences, 2023-2024 (magnetic biochar, graphene and carbon dots for biogas and water treatment); postdoc at Southern Federal University, Russia, 2020-2023 (biochar and metal-organic frameworks for polluted soil, adsorption, soil leaching); PhD at the University of Tehran, 2014-2019, with a stay at DTU, Denmark (photocatalysis for lignin conversion and dye removal).
+- Earlier work: postdoc at the Chinese Academy of Agricultural Sciences, 2023-2024 (magnetic biochar, graphene and carbon dots for biogas and water treatment); postdoc at Southern Federal University, Russia, 2020-2023 (biochar and metal-organic frameworks for polluted soil, adsorption, Fenton oxidation of polycyclic aromatic hydrocarbons, soil leaching); PhD at the University of Tehran, 2014-2019, with a stay at DTU, Denmark (photocatalysis for lignin conversion and dye removal).
+- Methods he has worked with: adsorption, photocatalysis, Fenton and reduction.
 - CIRCULIG, SUSLIG and LIGNOLOOP are grants of the research group. They are not personal grants of Mahmoud Mazarji.
 
 ## Pages
