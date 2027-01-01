@@ -1,29 +1,29 @@
 # Mahmoud Mazarji
 > Researcher in Advanced Microscopy of Lignin, Department of Chemistry, Stockholm University. Personal homepage: https://mazarji.github.io/
 
-## Status of the person (December 2026)
+## Status of the person (January 2027)
 - Early-career researcher employed at Stockholm University, working on imaging of lignin and nanoplastics.
 - Has completed one Marie Sklodowska-Curie fellowship (LIGNIRON, 2024-2026). Does not hold a grant of his own at the moment.
 - Has no research group of his own and no positions for PhD or master students.
 - Interested in writing proposals together to secure funding for imaging methods and nanoplastic research.
 
-## Status of the work (December 2026)
+## Status of the work (January 2027)
 - Finished and funded: LIGNIRON, Marie Sklodowska-Curie postdoctoral fellowship, 2024-2026, grant agreement 101110639 (https://doi.org/10.3030/101110639).
 - First results, preprint only: lignin-stabilized polystyrene nanoplastics as reference materials (https://doi.org/10.26434/chemrxiv.15001839/v1).
-- The homepage shows three parts (sharing knowledge, projects, proposal collaboration) and contact. About me has its own page.
+- The homepage shows sharing knowledge, projects, proposal collaboration, what he can help with (electron microscopy, multiphoton microscopy and FLIM, AI image analysis, materials and pollutant removal) and contact. About me has its own page.
 - Extending the method to other plastics. The current process for polystyrene is at about TRL 4 (his own estimate).
 - Principle: environmentally relevant reference nanoplastics without added dyes or labels.
 - Ongoing: lignin imaging (current position) and tests of fluorescence lifetime imaging (FLIM) for nanoplastics.
 - Open science: the preprint is free to read. The authors plan to share data and AI analysis code on GitHub after the paper is published; they are not shared yet.
 - Idea stage, not awarded projects: X-ray detection of nanoplastics (not done yet), other plastics, eco-corona studies, removal of nanoplastics from water.
 - Aim: environmentally relevant reference nanoplastics that more labs can use. Looking for partners (none of these are running projects): companies that make standard reference nanoplastics, AI tools for finding nanoplastics in images, X-ray detection, and hosts and partners for larger EU grants such as EIC Pathfinder and ERC.
-- Earlier work: postdoc at the Chinese Academy of Agricultural Sciences, 2023-2024 (magnetic biochar, graphene and carbon dots for biogas and water treatment); postdoc at Southern Federal University, Russia, 2020-2023 (biochar and metal-organic frameworks for polluted soil); PhD at the University of Tehran, 2014-2019, with a stay at DTU, Denmark (photocatalysis for lignin conversion and dye removal).
+- Earlier work: postdoc at the Chinese Academy of Agricultural Sciences, 2023-2024 (magnetic biochar, graphene and carbon dots for biogas and water treatment); postdoc at Southern Federal University, Russia, 2020-2023 (biochar and metal-organic frameworks for polluted soil, adsorption, soil leaching); PhD at the University of Tehran, 2014-2019, with a stay at DTU, Denmark (photocatalysis for lignin conversion and dye removal).
 - CIRCULIG, SUSLIG and LIGNOLOOP are grants of the research group. They are not personal grants of Mahmoud Mazarji.
 
 ## Pages
 - Homepage: https://mazarji.github.io/
 - About him, his passion and career path: https://mazarji.github.io/about.html
-- Projects: https://mazarji.github.io/projects.html
+- Projects, current and past, with country and university: https://mazarji.github.io/projects.html
 - LIGNIRON project, permanent address, with animation: https://mazarji.github.io/ligniron.html
 - Proposal collaboration, and who he would like to write with: https://mazarji.github.io/proposals.html
 - What are nanoplastics? A short guide: https://mazarji.github.io/nanoplastics.html
